@@ -4,9 +4,9 @@ import string
 import time
 
 # Lab configuration
-URL = "https://0a2a00dd0316362e8075626f0035004f.web-security-academy.net/"
-TRACKING_ID = "IfLcHpBNImv45LDa"
-SESSION = "lpGsab5qHFgWT5bSC8iLvFZuaPxYuJ6u"
+URL = "https://YOUR-LAB-ID.web-security-academy.net/"
+TRACKING_ID = "YOUR_TRACKING_ID"
+SESSION = "YOUR_SESSION_COOKIE"
 
 PASSWORD_LENGTH = 20
 CHARACTERS = string.ascii_lowercase + string.digits
