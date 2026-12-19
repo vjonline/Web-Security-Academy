@@ -25,7 +25,7 @@ that endpoint functionality is provided from Collaborator in BS.
 And we dont have that kinda money to buy it so we try the other way :)
 
 We noticed that we can execute JS from comment functionality but we get a problem related
-to CSRF, we must also get the CSRF token if we are running the scipt on user behalf so 
+to CSRF, we must also get the CSRF token if we wanna post on user behalf so 
 we get that using document.getElementsByName('csrf')[0].value.
 it lives in a hidden input on the comment form but our xss payload/script can read it as it
 is executes from the same origin 
